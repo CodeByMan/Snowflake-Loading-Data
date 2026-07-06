@@ -144,22 +144,6 @@ Execute the SQL script in your own Snowflake environment.
 
 ---
 
-## ⚠️ Important
-
-Before running the SQL script, update the following according to your Snowflake account:
-
-- Database name
-- Schema name
-- Warehouse name
-- Stage name
-- AWS S3 bucket
-- Storage integration
-- Credentials
-
-**Never upload passwords, private keys, or access credentials to GitHub.**
-
----
-
 ## ✅ Learning Outcomes
 
 Through this project, I learned how to:
