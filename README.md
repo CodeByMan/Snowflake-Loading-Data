@@ -1,5 +1,3 @@
-# ❄️ Snowflake Loading Data
-
 <div align="center">
 
 <h1>❄️ Snowflake Loading Data</h1>
@@ -16,63 +14,50 @@
 
 </div>
 
+---
+
 ## 📌 Project Overview
 
-This project demonstrates how to load data into **Snowflake** using cloud storage and SQL-based data loading steps. It covers the basic workflow of preparing CSV files, using AWS S3 policies/trust policies, writing Snowflake SQL scripts, and loading structured data into Snowflake tables.
+This project demonstrates how to load structured CSV data into **Snowflake** using **AWS S3** and **SnowSQL**. It covers the complete workflow of configuring cloud storage access, creating Snowflake objects, loading datasets, and validating the imported data using SQL.
 
-The project is part of my Cloud Data Engineering learning journey and focuses on practical Snowflake data loading concepts.
+The project is part of my **Cloud Data Engineering** learning journey and focuses on practical Snowflake data loading techniques.
 
-## 🎯 Objective
+---
 
-The main objective of this project is to understand and implement the process of loading CSV data into Snowflake.
+## 🎯 Objectives
 
-This project covers:
+- Learn Snowflake fundamentals
+- Configure AWS S3 integration
+- Load CSV data into Snowflake tables
+- Execute SQL scripts for data loading
+- Validate imported data
+- Understand cloud-based data warehouse workflows
 
-- Creating and using Snowflake SQL objects
-- Loading CSV files into Snowflake tables
-- Understanding Snowflake stages and data loading workflow
-- Using AWS S3-related policies for cloud data access
-- Practicing SnowSQL and SQL scripts
+---
 
-## 🧰 Project Workflow
+## ⚙️ Architecture
 
-1. **Prepare Data Files**
-   - CSV files are stored inside the `data/` folder.
+The data loading pipeline follows this workflow:
 
-2. **Configure Cloud Access**
-   - AWS S3 policy and trust policy files are included for access configuration reference.
+```text
+CSV Files
+     │
+     ▼
+ AWS S3 Bucket
+     │
+     ▼
+ Snowflake Stage
+     │
+     ▼
+ Snowflake Tables
+     │
+     ▼
+ SQL Queries & Validation
+```
 
-3. **Write Snowflake SQL**
-   - SQL commands are written in `snowflake intro.sql`.
+---
 
-4. **Load Data into Snowflake**
-   - Data is loaded from source files/cloud storage into Snowflake tables.
-
-5. **Validate Data**
-   - SQL queries are used to check and verify loaded data.
-
-## 🖼️ Project Screenshots
-
-### Data Loading Flow
-
-<img src="img/flow.png" alt="Snowflake Loading Flow" width="900"/>
-
-### SnowSQL
-
-<img src="img/snowsql.png" alt="SnowSQL Screenshot" width="900"/>
-
-## 🛠️ Tools and Technologies
-
-| Tool / Technology | Purpose |
-|---|---|
-| Snowflake | Cloud data warehouse |
-| SnowSQL | Snowflake command-line usage |
-| SQL | Data loading and querying |
-| AWS S3 | Cloud storage integration |
-| CSV | Source data format |
-| IAM Policies | Access control reference |
-
-## 📁 Project Structure
+## 📂 Project Structure
 
 ```text
 Snowflake-Loading-Data/
@@ -95,65 +80,106 @@ Snowflake-Loading-Data/
 └── .gitignore
 ```
 
-## 📄 Files Included
+---
 
-- **SQL Script:** `snowflake intro.sql`
-- **AWS S3 Policy:** `s3 policy.txt`
-- **Trust Policy:** `trust-policy.txt`
-- **Datasets:** `customer_detail.csv`, `TSLA.csv`, `TSLAmodified.csv`
-- **Images:** `flow.png`, `snowsql.png`
-- **Documentation:** `README.md`
-- **License:** `LICENSE`
-- **Git Ignore:** `.gitignore`
+## 🔄 Workflow
 
-## 🚀 How to Use This Project
+1. Prepare the CSV datasets.
+2. Configure AWS IAM policies and trust policy.
+3. Create Snowflake database objects.
+4. Upload data to AWS S3.
+5. Create Snowflake stages.
+6. Load data into Snowflake tables.
+7. Verify loaded data using SQL queries.
 
-### 1. Clone the repository
+---
+
+## 🖼️ Screenshot
+
+### SnowSQL
+
+<img src="img/snowsql.png" alt="SnowSQL" width="900"/>
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|------------|---------|
+| Snowflake | Cloud Data Warehouse |
+| SnowSQL | Snowflake CLI |
+| SQL | Data Loading & Querying |
+| AWS S3 | Cloud Storage |
+| CSV | Source Data |
+| AWS IAM | Access Management |
+
+---
+
+## 🚀 Getting Started
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/CodeByMan/Snowflake-Loading-Data.git
 ```
 
-### 2. Open the project folder
+Move into the project directory:
 
 ```bash
 cd Snowflake-Loading-Data
 ```
 
-### 3. Review the SQL script
-
-Open:
+Open the SQL script:
 
 ```text
 snowflake intro.sql
 ```
 
-### 4. Review sample data
-
-CSV files are available inside:
+Review the datasets inside:
 
 ```text
 data/
 ```
 
-### 5. Review cloud access policy examples
-
-Policy reference files:
+Review the AWS configuration files:
 
 ```text
 s3 policy.txt
 trust-policy.txt
 ```
 
-## ⚠️ Important Note
+Execute the SQL script in your own Snowflake environment.
 
-Before running the SQL script in your own Snowflake account, update database names, schema names, stage names, file paths, credentials, and integration settings according to your environment.
+---
 
-Do not upload real secrets, passwords, access keys, or private credentials to GitHub.
+## ⚠️ Important
 
-## ✅ Final Conclusion
+Before running the SQL script, update the following according to your Snowflake account:
 
-This project provides a practical introduction to loading data into Snowflake using SQL and cloud data engineering concepts. It is useful for learning Snowflake stages, CSV loading, cloud storage integration, and basic data warehouse workflows.
+- Database name
+- Schema name
+- Warehouse name
+- Stage name
+- AWS S3 bucket
+- Storage integration
+- Credentials
+
+**Never upload passwords, private keys, or access credentials to GitHub.**
+
+---
+
+## ✅ Learning Outcomes
+
+Through this project, I learned how to:
+
+- Work with Snowflake
+- Configure AWS S3 access
+- Load CSV data into a cloud data warehouse
+- Create and use Snowflake stages
+- Execute SQL scripts for ETL
+- Validate imported datasets
+
+---
 
 ## 👤 Author
 
@@ -164,10 +190,10 @@ Cloud Data Engineer
 
 ## 📄 License
 
-This project is licensed under the [MIT license](LICENSE).
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
 <p align="center">
-  <b>⭐ If you like this project, consider starring the repository!</b>
+<b>⭐ If you found this project helpful, consider giving it a star!</b>
 </p>
