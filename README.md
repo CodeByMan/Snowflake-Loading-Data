@@ -94,14 +94,6 @@ Snowflake-Loading-Data/
 
 ---
 
-## 🖼️ Screenshot
-
-### SnowSQL
-
-<img src="img/snowsql.png" alt="SnowSQL" width="900"/>
-
----
-
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
